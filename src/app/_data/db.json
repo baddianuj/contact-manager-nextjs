@@ -1,0 +1,48 @@
+{
+  "contacts": [
+    {
+      "id": "994d",
+      "name": "anuj 1",
+      "email": "anuj@gmail",
+      "userId": "1"
+    },
+    {
+      "id": "a7a5",
+      "name": " anuj baddi",
+      "email": "anujbaddi1026@gmail.com",
+      "userId": "1"
+    },
+    {
+      "id": "becf",
+      "name": "Anuj",
+      "email": "baddianuj@gmail.com",
+      "userId": "1"
+    },
+    {
+      "id": "03e8",
+      "name": "Anuj",
+      "email": "01fe23bcs420@kletech.ac.in",
+      "userId": "2"
+    },
+    {
+      "id": "e29f",
+      "name": "dsfgh",
+      "email": "baddianuj@gmail.com",
+      "userId": "2"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "user1",
+      "email": "user1@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "user2",
+      "email": "user2@gmail.com",
+      "password": "123456"
+    }
+  ]
+}
